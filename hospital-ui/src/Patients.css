@@ -1,0 +1,94 @@
+.patients-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.Card {
+  box-sizing: border-box;
+  width: 280px;
+  padding: 20px;
+  border: 1px solid #1a0606f0;
+  border-radius: 12px;
+  background-color: rgb(241, 214, 118);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.Card h2 {
+  color: #c90f0ce8;
+}
+
+.Card h3 {
+  color: #333;
+}
+
+.Card h4 {
+  color: #67031e;
+}
+
+.doctor-actions,
+.form-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.doctor-actions button,
+.form-actions button,
+.doctor-link {
+  box-sizing: border-box;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 12px;
+  background-color: #333;
+  color: white;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.doctor-actions button:hover,
+.form-actions button:hover,
+.doctor-link:hover {
+  background-color: #555;
+}
+
+.doctor-actions .delete-button {
+  background-color: #a31313;
+}
+
+.doctor-actions .delete-button:hover {
+  background-color: #7c0e0e;
+}
+
+.doctor-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.doctor-form input,
+.doctor-search {
+  box-sizing: border-box;
+  width: min(300px, 90vw);
+  padding: 10px;
+}
+
+.doctors-heading,
+.empty-message {
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .Card {
+    width: min(100%, 320px);
+  }
+}

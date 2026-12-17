@@ -1,0 +1,73 @@
+.login-page {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: min(360px, 100%);
+  padding: 24px;
+  box-sizing: border-box;
+  border: 1px solid #1a0606f0;
+  border-radius: 12px;
+  background-color: rgb(241, 214, 118);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.login-form h1 {
+  margin: 0 0 6px;
+  color: #c90f0ce8;
+}
+
+.login-input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+}
+
+.login-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.auth-button {
+  box-sizing: border-box;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 12px;
+  background-color: #333;
+  color: white;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.auth-button:hover {
+  background-color: #555;
+}
+
+.auth-button:focus-visible,
+.login-input:focus-visible {
+  outline: 2px solid #c90f0c;
+  outline-offset: 2px;
+}
+
+.clear-button {
+  background-color: #a31313;
+}
+
+.clear-button:hover {
+  background-color: #7c0e0e;
+}
